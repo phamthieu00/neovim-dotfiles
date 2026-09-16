@@ -1,5 +1,8 @@
 return {
   "stevearc/oil.nvim",
+  view_options = {
+    show_hidden = true,
+  },
   lazy = false,
   dependencies = {
     "nvim-tree/nvim-web-devicons",
