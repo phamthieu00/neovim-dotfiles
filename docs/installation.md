@@ -2,11 +2,12 @@
 
 ## Prerequisites
 
-Automatic provisioning supports Ubuntu 22.04/24.04 and macOS on x86_64 and
-arm64. On macOS, the installer bootstraps Homebrew when necessary and installs
-the required transport and Coding MVP tools in one command. On Ubuntu, Node.js
-and npm remain user-managed prerequisites; the installer provisions the other
-required tools.
+Automatic provisioning supports Ubuntu 24.04 and macOS on x86_64 and arm64.
+Ubuntu 22.04 is not supported: the official tree-sitter CLI archives require
+glibc 2.39, and 22.04 ships 2.35. On macOS, the installer bootstraps Homebrew
+when necessary and installs the required transport and Coding MVP tools in one
+command. On Ubuntu, Node.js and npm remain user-managed prerequisites; the
+installer provisions the other required tools.
 
 On Ubuntu, `make install` installs missing system packages with `apt-get`:
 

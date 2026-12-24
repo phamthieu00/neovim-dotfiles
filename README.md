@@ -5,7 +5,7 @@ long-lived software project.
 
 ## Requirements
 
-- Ubuntu 22.04/24.04 or macOS on x86_64/arm64 for automatic provisioning
+- Ubuntu 24.04 or macOS on x86_64/arm64 for automatic provisioning
 - Git, cURL, tar, gzip, unzip, and SHA-256 utilities
 - Neovim 0.12+ (the automated path pins 0.12.3)
 - ripgrep, Make, and a C compiler
